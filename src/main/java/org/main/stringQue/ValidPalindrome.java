@@ -17,7 +17,6 @@ public class ValidPalindrome {
         }
         int start = 0;
         int end = s.length() - 1;
-        boolean status = false;
         while (start <= end) {
 
             char a = s.charAt(start);
@@ -25,13 +24,11 @@ public class ValidPalindrome {
             if (a == b) {
                 start++;
                 end--;
-                status = true;
             } else {
-                status = false;
                 return false;
             }
 
         }
-        return status;
+        return true;
     }
 }

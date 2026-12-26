@@ -1,6 +1,5 @@
 package org.main.stringQue;
 
-import java.util.Arrays;
 
 public class ReverseVowelsString {
 
